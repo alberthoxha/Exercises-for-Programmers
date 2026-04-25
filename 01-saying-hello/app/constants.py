@@ -1,1 +1,1 @@
-GREETINGS = ('Hello', 'Hi', 'Hey', 'Welcome')
+GREETINGS = ("Hello", "Hi", "Hey", "Welcome")
