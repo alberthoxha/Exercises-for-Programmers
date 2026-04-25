@@ -87,13 +87,3 @@ Each exercise lives in its own numbered folder.
 55. [Text Sharing](55-text-sharing/)
 56. [Tracking Inventory](56-tracking-inventory/)
 57. [Trivia App](57-trivia-app/)
-
-## Progress
-
-0 / 57 complete.
-
-## Reference
-
-- Book: [Exercises for Programmers — Pragmatic Bookshelf](https://pragprog.com/titles/bhwb/exercises-for-programmers/)
-- Author: Brian P. Hogan
-- ISBN: 978-1-68050-122-3
